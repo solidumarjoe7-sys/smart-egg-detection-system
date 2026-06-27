@@ -1,0 +1,7 @@
+{
+  "name": "Smart Egg Detection System",
+  "description": "AI-Powered Egg Age & Fertility Classifier using Teachable Machine and Gemini Multimodal AI",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
